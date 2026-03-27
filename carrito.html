@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Carrito - D.A.S.K</title>
+    <link rel="stylesheet" href="CSS/carrito.CSS">
+     
+    <style>
+        body{
+            background:rgb(220, 210, 125);
+            color:white;
+            font-family: Arial;
+        }
+
+        .carrito-container{
+            width: 80%;
+            margin: 40px auto;
+        }
+
+        .producto-carrito{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            background:#1c1c1c;
+            padding:15px;
+            margin:10px 0;
+            border-radius:10px;
+        }
+
+        .cantidad button{
+            background:#8a2be2;
+            border:none;
+            color:white;
+            padding:5px 10px;
+            margin:0 5px;
+            border-radius:5px;
+            cursor:pointer;
+        }
+
+        .btn-finalizar{
+            background:green;
+            padding:12px 20px;
+            border:none;
+            color:white;
+            font-size:18px;
+            border-radius:8px;
+            cursor:pointer;
+            margin-top:20px;
+        }
+
+        .btn-vaciar{
+            background:red;
+            padding:10px 15px;
+            border:none;
+            color:white;
+            border-radius:8px;
+            cursor:pointer;
+            margin-top:10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <img src="IMG/Captura de pantalla 2026-02-20 204742.png" alt="logo" width="250">
+    <h1>Papelería D.A.S.K</h1>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Ver Productos</a>
+        <a href="formulario.html">Formulario</a>
+        <a href="Login.html">Login</a>
+        <a href="carrito.html">Carrito</a>
+    </nav>
+</header>
+
+<div class="carrito-container">
+
+    <h1> Tu Carrito</h1>
+
+    <div id="lista-carrito"></div>
+
+    <h2>Total: $<span id="total">0</span></h2>
+
+    <button class="btn-finalizar" onclick="finalizarCompra()">Finalizar Compra</button>
+    <br>
+    <button class="btn-vaciar" onclick="vaciarCarrito()">Vaciar Carrito</button>
+
+</div>
+
+<script src="JS/carrito.js"></script>
+
+
+</body>
+</html>

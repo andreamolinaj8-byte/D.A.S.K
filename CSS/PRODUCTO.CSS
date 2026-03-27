@@ -1,0 +1,173 @@
+body{
+    background-color: rgb(226, 226, 87);
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding: 0;
+}
+
+#productosGrid{
+    display: grid;
+    
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    padding: 40px;
+
+}
+
+.producto-card{
+    background-color:#f0ffab;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 8px 20px #dfec2b;
+    position: relative;
+}
+
+.producto-card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgb(0,0,0,015);
+}
+
+.producto-card img{
+    width: 100%;
+    height: 200px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    object-fit: cover;
+}
+
+.producto-card h3{
+    font-size: 1.8rem;
+    margin: 10px 0;
+    color: rgb(6, 211, 74);
+}
+
+.producto-card p{
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin: 10px 0;
+    color: #676000;
+}
+
+.producto-card button{
+    background-color: rgb(255, 217, 0);
+    color: rgb(75, 67, 16);
+    border: none;
+    padding: 10px 18px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.producto-card button:hover{
+    background-color: #e2e2e2;
+    transform: scale(1.05);
+}
+
+body{
+    background-color: rgb(217, 204, 85);
+    color: rgb(0, 0, 0);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size:  18px;
+    margin: 25px;
+
+}
+
+h1{
+    color:rgb(6, 211, 74);
+    font-size: 3rem;
+}
+
+.controles label{
+    font-size: 30px;
+    cursor: pointer;
+    margin: 5px;
+    color: rgb(217, 158, 81);
+}
+
+.controles :hover{
+    color: beige;
+}
+
+.footer{
+    background-color: rgb(241, 214, 55);
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    padding: 30px;
+    margin-top: 50px;
+}
+
+.footer a{
+    text-decoration: none;
+}
+
+.footer a:hover{
+    text-decoration: underline;
+}
+
+header{
+    background-color: white;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+main{
+    background-color: rgba(255,255,255,0.6);
+    padding: 30px;
+    border-radius: 20px;
+}
+
+header{
+    background: linear-gradient(90deg, rgb(83, 231, 63), rgb(214, 255, 103));
+    width: 100%;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+header img{
+    width: 200px;
+    border-radius: 85px;
+}
+
+nav a{
+    color: rgb(248, 250, 249);
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+    font-size: 30px;
+    padding: 10px 15px;
+    border-radius: 20px;
+    transition: 0.3s;
+    transition: transform 0.3s, background-color 0.3s, box-shadow 0.3s;
+
+}
+
+nav a:hover{
+    background-color: white;
+    color: rgb(2,131,45);
+    transform: scale(1.1);
+    transform: scale(1.15);
+    box-shadow: 0 0 15px white;
+}
+
+button{
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover{
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+button:active{
+    transform: scale(0.95);
+}
+img{
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+
+img:hover{
+    transform: scale(1.1);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}

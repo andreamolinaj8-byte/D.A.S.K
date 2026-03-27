@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&display=swap');
+
+body {
+    background-color: rgba(235, 210, 135, 0.939);
+    color: rgb(53, 115, 30);
+    font-family: 'DM Sans', Arial, sans-serif;
+    font-size: 15px;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+#formulario {
+    width: 100%;
+    max-width: 560px;
+    margin: auto;
+}
+
+form {
+    background-color: rgb(243, 235, 167);
+    padding: 29px 34px;
+    border-radius: 20px;
+    box-shadow: 0px 8px 24px rgba(53, 115, 30, 0.25);
+    text-align: left;
+    border: 1px solid rgba(255, 254, 167, 0.74);
+}
+
+h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    color: rgb(53, 115, 30);
+    margin-bottom: 10px;
+}
+
+#formulario label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 6px;
+    font-weight: 500;
+    color: rgb(53, 115, 30);
+    font-size: 0.78rem;
+    font-family: 'DM Sans', Arial, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+#formulario input,
+#formulario select,
+#formulario textarea {
+    background-color: white;
+    border-radius: 14px;
+    width: 100%;
+    padding: 10px 16px;
+    border: none;
+    color: rgb(53, 115, 30);
+    font-family: 'DM Sans', Arial, sans-serif;
+    font-size: 0.95rem;
+    box-sizing: border-box;
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+#formulario textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 24px;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 0.9rem;
+    background: linear-gradient(45deg, #ebdd7c, #e4f587, #ebdd7c);
+    font-family: 'DM Sans', Arial, sans-serif;
+    color: rgb(53, 115, 30);
+    box-shadow: 0px 4px 16px rgba(53, 115, 30, 0.25);
+    transition: 0.3s;
+    position: relative;
+    overflow: hidden;
+    letter-spacing: 0.05em;
+
+}
+button::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg, transparent 0%, rgba(255,255,255,0.55) 50%, transparent 100%);
+    transform: translateX(-100%);
+    transition: transform 0.55s ease;
+}
+button:hover {
+    transform: scale(1.03);
+
+    color: rgb(53, 115, 30);
+    box-shadow: 0px 8px 24px rgba(53, 115, 30, 0.35);
+    filter: brightness(1.08);
+}
+button:hover::after{
+    transform: translateX(100%);
+}
